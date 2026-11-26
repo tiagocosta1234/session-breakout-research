@@ -18,9 +18,7 @@ data it was not tuned on?
 | DAX | DAX 40 | Dukascopy `DEUIDXEUR` | London / Frankfurt |
 | GC | Gold | Dukascopy `XAUUSD` | Asia, London, New York |
 
-1-minute bid candles, January 2013 to November 2026. These are CFD price feeds that track the futures
-closely during the session; their spread is modelled as a cost (below). Raw files are not committed;
-`scripts/download.py` rebuilds them.
+~~1-minute bid candles, January 2013 to November 2026.~~ See revision 1.1 below.
 
 ## Sessions (local exchange time, so daylight saving is handled by the exchange clock)
 
@@ -73,6 +71,28 @@ Walk-forward check on the finalists: 3-year fit window, 1-year step.
 6. No single year contributes more than 40% of total profit.
 
 A variant that fails any criterion is reported as failed. If nothing passes, that is the result.
+
+## Revision 1.1 (same evening, before any backtest was run)
+
+The Dukascopy feed throttled bulk downloads to about 20 seconds per day of data, which makes the
+2013–2026 history impractical. The study switches to broker CFD history that was already
+available: 1-minute **bid and ask** candles for US100 (Nasdaq 100), US500 (S&P 500), GER40 (DAX) and
+XAUUSD (gold), **October 2021 to October 2026**. Server time is New York + 7 hours (checked: the 08:30 ET
+US data-release spike sits at 15:30 server time in both winter and summer). Signals use bid candles;
+costs use the recorded spread.
+
+Changes that follow from this, all decided before any result:
+
+| Item | Was | Now |
+|---|---|---|
+| Train | 2013–2019 | 2021-10 → 2023-12 |
+| Validation | 2020–2022 | 2024-01 → 2024-12 |
+| Locked test | 2023 → 2026-11 | 2025-01 → 2026-10 |
+| Costs | fixed points | median recorded spread of the market at that session open + 0.25 × spread slippage, per trade |
+| Walk-forward | 3y fit / 1y step | 1y fit / 6-month step |
+| Test trades needed | 200 | 150 |
+
+Everything else (rules, 216 variants, pass criteria 1, 2, 4, 5, 6) is unchanged.
 
 ## Outputs
 

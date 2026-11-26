@@ -1,4 +1,7 @@
-"""Dukascopy 1-minute candles: download, cache and load.
+"""1-minute candles: Dukascopy downloader, plus the loader used by the study.
+
+The study itself runs on broker bid/ask history (scripts/import_cfd.py, see docs/PLAN.md
+revision 1.1); the Dukascopy downloader is kept for anyone extending the history further back.
 
 Usage:
     python scripts/download.py NQ 2013-01-01 2026-11-25
