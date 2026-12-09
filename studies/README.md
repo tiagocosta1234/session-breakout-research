@@ -5,7 +5,7 @@ These are the pre-registered tests run around the one rule that held up, the **N
 other side of the box, 3R target, flat at 16:00. Each folder keeps the pre-registration (`PREREG_*.md`) with the
 sha256 it was hashed to before the run (check with `sha256sum -c PREREG_X.md.sha256`), the script and its output,
 copied verbatim except for two kinds of edit: data paths now read `BREAKOUT_DATA` (and `BREAKOUT_DOW` for the Dow CFD
-bars, which are not included), and five pre-registrations were redacted of third-party names and private paths
+bars, which are not included), and 14 pre-registrations were redacted of third-party names, private paths and informal request quotes
 (`ny_box/REDACTIONS.md` lists their original pre-run hashes). Scripts write their outputs to the current directory; trade files live in `trades/`.
 
 DEV = 2019-10 to 2022-12, TEST = 2023-01 to 2026-09, costs NQ 1.0 / ES 0.75 / GC 0.32 / SI 0.008 points per round trip.

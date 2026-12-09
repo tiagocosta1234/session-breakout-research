@@ -1,4 +1,4 @@
-# PREREG: frozen NY-box rule on crypto perps (Kami 8 Dec 2026: "lets build a perps algorithmic trading system")
+# PREREG: frozen NY-box rule on crypto perps (registered 8 Dec 2026)
 Registered 2026-12-08 before any data download or run. Earlier crypto work (ledger 2036-2038, Rounds 139/142/154/334-336)
 found no edge in BTC 1m/1h signals, ML, TSMOM or weekend gaps; the box rule has never been run on crypto.
 

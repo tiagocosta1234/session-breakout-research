@@ -1,4 +1,4 @@
-# PREREG: optimise the NY box breakout (Kami 8 Dec 2026: "try everything to optimize the win rate and profitability")
+# PREREG: optimise the NY box breakout (registered 8 Dec 2026)
 Registered before any optimisation run. Baseline = PREREG_NY_BOX_REEL.md rules (NQ, 1 pt cost).
 
 ## Split

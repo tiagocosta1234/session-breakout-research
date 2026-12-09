@@ -1,5 +1,4 @@
-# PREREG: a breakout per session (London, Tokyo) on NQ (Kami 9 Dec 2026: "a different breakout strategy for each one of them",
-# "work on the breakouts then")
+# PREREG: a breakout per session (London, Tokyo) on NQ (registered 9 Dec 2026)
 Registered 2026-12-09 before any run. The frozen NY box rule already failed on London (H2, -0.07R) and Tokyo (T1, +0.02R).
 This round searches a FIXED grid of breakout variants per session on DEV only and tests the DEV pick once on TEST.
 Prior warning: London has ~1,400 failed tests in this repo; a pass here would still need a forward record.

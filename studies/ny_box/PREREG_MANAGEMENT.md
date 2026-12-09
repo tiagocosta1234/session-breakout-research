@@ -1,4 +1,4 @@
-# PREREG: trade management for the NQ box - higher win rate without losing net R (Kami 8 Dec 2026)
+# PREREG: trade management for the NQ box - higher win rate without losing net R (registered 8 Dec 2026)
 Registered 2026-12-08 before any run. Entries unchanged (base rule, PREREG_NY_BOX_REEL.md). Never tested before here:
 partial exits and trailing (the 5,184 search had targets, BE and stops only).
 - M1: 50% off at +1R, stop on the rest to entry, rest targets 3R (or 16:00).

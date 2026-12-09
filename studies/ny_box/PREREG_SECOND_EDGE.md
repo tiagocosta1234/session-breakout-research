@@ -1,4 +1,4 @@
-# PREREG: a second NQ stream alongside the NY box (Kami 8 Dec 2026: "go #2")
+# PREREG: a second NQ stream alongside the NY box (registered 8 Dec 2026)
 Registered 2026-12-08 before any run. Each rule below has never been run in this repo as a stand-alone stream.
 Base stream (unchanged): NY box, PREREG_NY_BOX_REEL.md. Engine pieces, costs (NQ 1.0 pt) and bar order as in box_limit.py
 (same-bar stop+target -> stop; target only from the bar after entry; flat 16:00 NY). Entries are at market on the 5m close.

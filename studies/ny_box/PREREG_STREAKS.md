@@ -1,5 +1,4 @@
-# PREREG: streak / equity-curve filters on the NQ NY box rule (Kami 8 Dec 2026: "optimize the win rate and net profit
-# through streaks and other conditions")
+# PREREG: streak / equity-curve filters on the NQ NY box rule (registered 8 Dec 2026)
 Registered 2026-12-08 before any run. Day features F1-F10 were already tested (PREREG_WIN_DAYS: NOT SHOWN); this family
 (the bot's OWN past results) has never been tested.
 

@@ -1,5 +1,8 @@
 # Do intraday breakout strategies work on futures?
 
+[![tests](https://github.com/tiagocosta1234/session-breakout-research/actions/workflows/tests.yml/badge.svg)](https://github.com/tiagocosta1234/session-breakout-research/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 > A pre-registered test of 5 breakout families on 6 markets (NQ, ES, gold, silver, BTC and ETH perps) at the Tokyo, London
 > and New York opens: 288 cells, 2019-2026, 1-minute data, realistic costs. Plan and pass criteria: `docs/PLAN.md`
 > (committed before any result).

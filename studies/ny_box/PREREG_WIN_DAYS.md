@@ -1,4 +1,4 @@
-# PREREG: which days is the NQ box more likely to win? (Kami 8 Dec 2026: "try to understand when a day is more likely to win")
+# PREREG: which days is the NQ box more likely to win? (registered 8 Dec 2026)
 Registered 2026-12-08 before any run. Trades = the frozen base rule (PREREG_NY_BOX_REEL.md), NQ, cost 1 pt, rebuilt with
 box_limit.signals + MKT (reproduces n 884, +0.161R). DEV = trades 2019-10..2022-12, TEST = 2023-01..2026-09.
 

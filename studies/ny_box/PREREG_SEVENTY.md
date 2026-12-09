@@ -1,4 +1,4 @@
-# PREREG: search for a 70%+ win-rate cell at 1:2 RR on the NQ box (Kami 8 Dec 2026: "get the strategy to reproduce 70%+ win rate at 1:2RR")
+# PREREG: search for a 70%+ win-rate cell at 1:2 RR on the NQ box (registered 8 Dec 2026)
 Registered 2026-12-08 before any run. Trades: base entries/stop (PREREG_NY_BOX_REEL.md), target 2R, cost 1 pt + 0.05R; win = R > 0.
 Conditions: features F1..F10 of WIN_DAYS_FEATURES.csv (PREREG_WIN_DAYS.md), each split in DEV terciles (F7 by weekday, F8 yes/no)
 -> single conditions and all pairs of conditions on different features.

@@ -1,5 +1,5 @@
 # PREREG: NY 9:00-9:30 box breakout (StrategyLab reel, Instagram DgqTVpQR2xv, 7 Dec 2026)
-Registered 2026-12-08 before any run. Rules read from the video frames (Kami: "test the strategy from the video").
+Registered 2026-12-08 before any run. Rules read from the video frames.
 
 ## Rules (as shown in the reel)
 - Market: NQ futures (Databento NQ.F continuous 1m, 2019-10 .. 2026-09-25), times New York.

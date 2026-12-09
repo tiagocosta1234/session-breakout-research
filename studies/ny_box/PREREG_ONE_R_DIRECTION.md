@@ -1,5 +1,4 @@
-# PREREG: NQ NY box at a 1:1 target + direction filters (Kami 9 Dec 2026: "try the same ny breakout we have but only aim for
-# 1:1 target, and try to filter direction")
+# PREREG: NQ NY box at a 1:1 target + direction filters (registered 9 Dec 2026)
 Registered 2026-12-09 before any run.
 
 ## Base
@@ -26,7 +25,7 @@ Descriptive: base 1R vs 3R, every filter's DEV/TEST win rate and mean R, and ES 
 Script: futures/ny_box/one_r_direction.py, output ONE_R_DIRECTION_OUTPUT.txt.
 
 ## Amendment 1 (2026-12-09, before any result was seen: the first run was stopped unread)
-Kami: "on all symbols, then same thing but with 0.5R target", "the breaking candle always have to be strong".
+Scope: all four symbols, then the same with a 0.5R target; the breaking candle must be strong.
 - Markets: NQ, ES, GC, SI (Databento 1m, costs 1.0 / 0.75 / 0.32 / 0.008), same frozen box rule each.
 - Targets: 1R (primary, as above) and 0.5R (second family, same filters, same selection and test bars, judged separately).
 - New filter D9 strong breaking candle: the signal 5-minute candle closes in the trade direction (close beyond open) and its

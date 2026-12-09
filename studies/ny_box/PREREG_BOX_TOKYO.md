@@ -1,4 +1,4 @@
-# PREREG: frozen box rule on the Tokyo session (Kami 8 Dec 2026: "test tokyo")
+# PREREG: frozen box rule on the Tokyo session (registered 8 Dec 2026)
 Registered 2026-12-08 before any run. Nothing here has been run on Tokyo before. Same frozen rule as PREREG_BOX_NEWMARKETS.md
 (and PREREG_NY_BOX_REEL.md), no re-tuning; code reuses box_newmarkets.trades / summ unchanged.
 

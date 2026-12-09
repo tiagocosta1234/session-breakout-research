@@ -1,4 +1,4 @@
-# PREREG: limit-order retest entry for the NQ NY box (Kami 8 Dec 2026: "go #3")
+# PREREG: limit-order retest entry for the NQ NY box (registered 8 Dec 2026)
 Registered 2026-12-08 before any run. Goal: better fills on the one shown stream (PREREG_NY_BOX_REEL.md, NQ, +0.161R).
 Signal is unchanged (box 09:00-09:30 NY, first 5m close outside by 10:30, 15m SMA50/200 agrees).
 

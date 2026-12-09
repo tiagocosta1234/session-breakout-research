@@ -1,4 +1,4 @@
-# PREREG: frozen box rule on new markets and sessions (Kami 8 Dec 2026: "push and start #1")
+# PREREG: frozen box rule on new markets and sessions (registered 8 Dec 2026)
 Registered 2026-12-08 before any run. Goal: more trades a year from the SAME frozen rule (PREREG_NY_BOX_REEL.md), no re-tuning.
 Nothing here has been run on these market/session pairs before.
 
