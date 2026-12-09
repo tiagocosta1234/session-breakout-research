@@ -29,6 +29,28 @@ Every trade: `results/trades/`.
 
 ![equity](results/figures/equity_curves.png)
 
+## Phase 2: every London breakout on CME futures
+Plan `docs/PLAN_LONDON.md` (hashed and committed before the run); code `src/breakout/london.py`, `scripts/run_london.py`;
+results `results/london/` (`verdicts.csv` every cell, `summary.txt`, trades per market).
+
+**0 of 3,320 cells passed.** Only 16 cells had DEV P <= 0.05, fewer than the ~166 chance alone gives, and none cleared
+Benjamini-Hochberg, so none reached TEST.
+
+- Before costs 51% of cells are positive: a coin flip. After costs about 20%.
+- Target size changes the win rate, not the edge: 66% / 50% / 37% / 33% wins at 0.5 / 1 / 2 / 3 R, all about -0.05 R a trade.
+- DEV winners did not hold: the best DEV cells (squeeze on ES and NQ, +0.3 R) were negative on TEST.
+- The most consistent London cell is NQ, 60-minute opening range, stop order, trend filter, 3R (+0.22 R DEV, +0.12 R
+  TEST, both halves positive, TEST P 0.08): the same idea as the NY box, a lead for forward testing only.
+- NQ fades of the pre-London box and the Asian range held to the close look good in total R but win 13-18% of trades
+  with 50-100 R drawdowns.
+
+## Related studies
+The NY box rule and 13 pre-registered follow-ups, with hashes, code and outputs: `studies/README.md`.
+
+## Top 3 per study
+Equity curves and R stats of the three best variants of every study (hindsight ranking, descriptive):
+`results/top3/TOP3.md`.
+
 ## Limits
 - One cost level per market (CME: 1 tick-ish round trip incl. slippage; perps: taker 0.05% a side + slippage + funding
   allowance). Maker-only execution would cut crypto costs but also misses fast breakouts.

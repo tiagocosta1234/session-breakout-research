@@ -1,0 +1,24 @@
+DEV base: n 385, win 34.3%, mean R +0.087
+   R1 prev won        keep  253 ( 66%) win 36.4% mean R +0.159 (+0.072)
+   R2 prev lost       keep  133 ( 35%) win 30.8% mean R -0.027 (-0.115)
+   R3 lstreak>=3      keep  279 ( 72%) win 34.8% mean R +0.074 (-0.014)
+   R4 lstreak>=5      keep  337 ( 88%) win 35.3% mean R +0.102 (+0.014)
+   R5 last10<=0       keep  228 ( 59%) win 32.5% mean R +0.025 (-0.062)
+   R6 last10>0        keep  167 ( 43%) win 38.3% mean R +0.231 (+0.144)
+   R7 last20<0        keep  233 ( 61%) win 33.0% mean R +0.029 (-0.058)
+   R8 same side lost  keep  253 ( 66%) win 33.6% mean R +0.053 (-0.034)
+   R9 back-to-back    keep  210 ( 55%) win 33.3% mean R +0.055 (-0.032)
+   R10 wstreak>=2     keep  345 ( 90%) win 35.1% mean R +0.120 (+0.033)
+TEST base: n 499, win 38.3%, mean R +0.217
+   R1 prev won        keep  308 ( 62%) win 41.6% mean R +0.343 (+0.126)
+   R2 prev lost       keep  191 ( 38%) win 33.0% mean R +0.013 (-0.203)
+   R3 lstreak>=3      keep  392 ( 79%) win 37.8% mean R +0.210 (-0.007)
+   R4 lstreak>=5      keep  459 ( 92%) win 38.3% mean R +0.224 (+0.007)
+   R5 last10<=0       keep  348 ( 70%) win 36.5% mean R +0.154 (-0.063)
+   R6 last10>0        keep  151 ( 30%) win 42.4% mean R +0.363 (+0.146)
+   R7 last20<0        keep  391 ( 78%) win 35.0% mean R +0.115 (-0.102)
+   R8 same side lost  keep  340 ( 68%) win 35.3% mean R +0.080 (-0.137)
+   R9 back-to-back    keep  244 ( 49%) win 37.3% mean R +0.216 (-0.001)
+   R10 wstreak>=2     keep  436 ( 87%) win 39.0% mean R +0.251 (+0.034)
+DEV pick: R1 prev won
+TEST R1 prev won: kept 308/499, win 41.6% vs 38.3%, mean R +0.343 vs +0.217, perm P 0.016, 2023-24 better True, 2025-26 better True -> SHOWN

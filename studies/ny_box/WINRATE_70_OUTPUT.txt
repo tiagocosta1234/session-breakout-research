@@ -1,0 +1,8 @@
+NQ box, same entries/stop, smaller targets (descriptive; cost 1 pt + 0.05R slip). Win = R > 0.
+  target 3.0R: all win 36.5% R +0.111 | 2023-26 win 38.3% R +0.167 | R/yr +14.0
+  target 1.0R: all win 53.1% R -0.010 | 2023-26 win 54.5% R +0.019 | R/yr -1.2
+  target 0.6R: all win 64.4% R -0.042 | 2023-26 win 65.3% R -0.022 | R/yr -5.3
+  target 0.5R: all win 68.6% R -0.043 | 2023-26 win 69.9% R -0.017 | R/yr -5.4
+  target 0.4R: all win 72.7% R -0.053 | 2023-26 win 73.9% R -0.032 | R/yr -6.7
+  target 0.3R: all win 78.6% R -0.049 | 2023-26 win 79.6% R -0.033 | R/yr -6.2
+  target 0.2R: all win 84.8% R -0.054 | 2023-26 win 85.6% R -0.042 | R/yr -6.8

@@ -1,0 +1,12 @@
+T1 NQ TKY: n 801 (115/yr), wins 37.3%, mean R +0.018 (gross +0.071), boot P 0.3652, years+ 5/8 -> NOT SHOWN
+    2019:-0.04 2020:+0.09 2021:-0.28 2022:-0.03 2023:+0.10 2024:+0.16 2025:+0.02 2026:+0.05
+    corr w/ NQ NY daily R +0.07; same-day overlap 410 days
+T2 ES TKY: n 772 (111/yr), wins 37.0%, mean R -0.133 (gross +0.025), boot P 0.9936, years+ 0/8 -> NOT SHOWN
+    2019:-0.21 2020:-0.02 2021:-0.33 2022:-0.06 2023:-0.17 2024:-0.06 2025:-0.22 2026:-0.02
+    corr w/ NQ NY daily R +0.00; same-day overlap 399 days
+T3 GC TKY: n 759 (105/yr), wins 33.7%, mean R -0.008 (gross +0.125), boot P 0.5516, years+ 3/8 -> NOT SHOWN
+    2019:-0.49 2020:-0.12 2021:-0.16 2022:+0.05 2023:-0.17 2024:-0.15 2025:+0.26 2026:+0.56
+    corr w/ NQ NY daily R +0.03; same-day overlap 357 days
+T4 SI TKY: n 553 (76/yr), wins 28.9%, mean R -0.161 (gross -0.036), boot P 0.9902, years+ 2/8 -> NOT SHOWN
+    2019:-0.46 2020:-0.02 2021:-0.14 2022:+0.17 2023:-0.66 2024:-0.37 2025:-0.20 2026:+0.02
+    corr w/ NQ NY daily R +0.04; same-day overlap 270 days

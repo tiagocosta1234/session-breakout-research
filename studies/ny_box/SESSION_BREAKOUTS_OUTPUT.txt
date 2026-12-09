@@ -1,0 +1,14 @@
+LDN: 72 variants; DEV eligible 0
+   DEV top (60, 15, True, 'mid', 3.0): DEV n 293 mean R +0.075 P 0.231 | TEST n 361 mean R -0.122 win 24%
+   DEV top (60, 1, True, 'mid', 3.0): DEV n 338 mean R +0.059 P 0.281 | TEST n 425 mean R -0.111 win 24%
+   DEV top (60, 15, True, 'side', 2.0): DEV n 293 mean R +0.055 P 0.244 | TEST n 361 mean R -0.038 win 34%
+   DEV top (60, 15, True, 'side', 3.0): DEV n 293 mean R +0.051 P 0.294 | TEST n 361 mean R +0.017 win 29%
+   DEV top (60, 5, True, 'side', 3.0): DEV n 315 mean R +0.043 P 0.333 | TEST n 397 mean R -0.036 win 27%
+   LDN: no eligible DEV variant -> NOT SHOWN
+TKY: 72 variants; DEV eligible 0
+   DEV top (15, 5, True, 'mid', 3.0): DEV n 368 mean R +0.065 P 0.236 | TEST n 481 mean R -0.015 win 29%
+   DEV top (15, 5, True, 'mid', 2.0): DEV n 368 mean R +0.005 P 0.503 | TEST n 481 mean R -0.038 win 36%
+   DEV top (15, 1, False, 'side', 2.0): DEV n 819 mean R +0.005 P 0.468 | TEST n 953 mean R -0.068 win 35%
+   DEV top (30, 1, False, 'side', 2.0): DEV n 782 mean R +0.003 P 0.467 | TEST n 924 mean R -0.059 win 36%
+   DEV top (15, 15, False, 'mid', 2.0): DEV n 757 mean R +0.001 P 0.511 | TEST n 907 mean R -0.128 win 34%
+   TKY: no eligible DEV variant -> NOT SHOWN

@@ -1,0 +1,5 @@
+NQ DEV: BASE win 34.3% R +0.087 | M1 win 51.2% R +0.039 | M2 win 42.9% R +0.054 | M3 win 44.4% R +0.100
+NQ TEST: BASE win 38.3% R +0.217 | M1 win 54.5% R +0.110 | M2 win 46.3% R +0.133 | M3 win 50.7% R +0.133
+DEV pick: M3 (candidates with win >= base+5pts: ['M1', 'M2', 'M3'])
+ES (all years): BASE win 31.3% R -0.040 | M1 win 49.4% R -0.095 | M2 win 41.3% R -0.074 | M3 win 41.9% R -0.062
+TEST M3: win 50.7% vs 38.3%, R +0.133 vs +0.217, P(loss>0.05R) 0.775, ES -0.062 vs -0.040 -> NOT SHOWN

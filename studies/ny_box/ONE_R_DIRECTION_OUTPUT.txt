@@ -1,0 +1,88 @@
+
+NQ: DEV n 385, TEST n 499 | base win/R  0.5R 67% -0.025 / 70% +0.033 | 1R 51% +0.003 / 55% +0.069 | 3R +0.087 / +0.217  (DEV / TEST)
+   1R   D1: DEV keep  62% win 52.9% R +0.039 | TEST keep  65% win 50.3% R -0.014
+   1R   D2: DEV keep  59% win 51.8% R +0.015 | TEST keep  61% win 53.9% R +0.069
+   1R   D3: DEV keep  78% win 52.7% R +0.036 | TEST keep  76% win 50.5% R -0.009
+   1R   D4: DEV keep  77% win 52.4% R +0.027 | TEST keep  76% win 53.8% R +0.060
+   1R   D5: DEV keep  61% win 53.8% R +0.059 | TEST keep  63% win 52.7% R +0.031
+   1R   D6: DEV keep  59% win 48.7% R -0.041 | TEST keep  62% win 54.5% R +0.071
+   1R   D7: DEV keep  57% win 48.4% R -0.053 | TEST keep  59% win 56.6% R +0.102
+   1R   D8: DEV keep  56% win 54.7% R +0.077 | TEST keep  61% win 50.5% R -0.010
+   1R   D9: DEV keep  52% win 56.2% R +0.108 | TEST keep  55% win 55.5% R +0.092
+   NQ 1R DEV pick D9: TEST kept 274/499, win 55.5% vs 54.5%, R +0.092 vs +0.069, perm P 0.2807, 2023-24 False, 2025-26 True -> NOT SHOWN
+   0.5R D1: DEV keep  62% win 67.9% R -0.007 | TEST keep  65% win 67.0% R -0.014
+   0.5R D2: DEV keep  59% win 67.5% R -0.014 | TEST keep  61% win 69.1% R +0.020
+   0.5R D3: DEV keep  78% win 67.0% R -0.021 | TEST keep  76% win 66.1% R -0.025
+   0.5R D4: DEV keep  77% win 67.2% R -0.018 | TEST keep  76% win 68.7% R +0.014
+   0.5R D5: DEV keep  61% win 69.7% R +0.019 | TEST keep  63% win 68.1% R +0.001
+   0.5R D6: DEV keep  59% win 63.7% R -0.066 | TEST keep  62% win 69.8% R +0.033
+   0.5R D7: DEV keep  57% win 65.2% R -0.052 | TEST keep  59% win 72.2% R +0.067
+   0.5R D8: DEV keep  56% win 67.8% R -0.008 | TEST keep  61% win 67.3% R -0.008
+   0.5R D9: DEV keep  52% win 70.1% R +0.033 | TEST keep  55% win 71.2% R +0.051
+   NQ 0.5R DEV pick D9: TEST kept 274/499, win 71.2% vs 69.9%, R +0.051 vs +0.033, perm P 0.2558, 2023-24 False, 2025-26 True -> NOT SHOWN
+
+ES: DEV n 399, TEST n 487 | base win/R  0.5R 68% -0.063 / 66% -0.081 | 1R 51% -0.059 / 48% -0.112 | 3R -0.014 / -0.062  (DEV / TEST)
+   1R   D1: DEV keep  62% win 47.4% R -0.138 | TEST keep  63% win 49.7% R -0.079
+   1R   D2: DEV keep  54% win 52.5% R -0.027 | TEST keep  59% win 47.4% R -0.124
+   1R   D3: DEV keep  77% win 49.8% R -0.087 | TEST keep  78% win 47.2% R -0.129
+   1R   D4: DEV keep  72% win 49.7% R -0.090 | TEST keep  73% win 47.9% R -0.115
+   1R   D5: DEV keep  61% win 48.6% R -0.114 | TEST keep  63% win 50.2% R -0.075
+   1R   D6: DEV keep  71% win 53.2% R -0.013 | TEST keep  72% win 49.4% R -0.079
+   1R   D7: DEV keep  59% win 49.6% R -0.088 | TEST keep  60% win 44.2% R -0.180
+   1R   D8: DEV keep  58% win 46.1% R -0.163 | TEST keep  59% win 50.7% R -0.060
+   1R   D9: DEV keep  56% win 51.6% R -0.044 | TEST keep  56% win 47.3% R -0.126
+   ES 1R DEV pick D6: TEST kept 350/487, win 49.4% vs 48.0%, R -0.079 vs -0.112, perm P 0.1253, 2023-24 True, 2025-26 True -> NOT SHOWN
+   0.5R D1: DEV keep  62% win 64.7% R -0.115 | TEST keep  63% win 68.2% R -0.054
+   0.5R D2: DEV keep  54% win 71.4% R -0.012 | TEST keep  59% win 65.2% R -0.091
+   0.5R D3: DEV keep  77% win 65.7% R -0.095 | TEST keep  78% win 65.4% R -0.088
+   0.5R D4: DEV keep  72% win 68.9% R -0.050 | TEST keep  73% win 64.1% R -0.106
+   0.5R D5: DEV keep  61% win 64.9% R -0.113 | TEST keep  63% win 67.8% R -0.059
+   0.5R D6: DEV keep  71% win 67.6% R -0.064 | TEST keep  72% win 66.3% R -0.071
+   0.5R D7: DEV keep  59% win 66.9% R -0.076 | TEST keep  60% win 65.8% R -0.079
+   0.5R D8: DEV keep  58% win 64.3% R -0.118 | TEST keep  59% win 70.5% R -0.020
+   0.5R D9: DEV keep  56% win 68.9% R -0.038 | TEST keep  56% win 62.9% R -0.121
+   ES 0.5R DEV pick D2: TEST kept 287/487, win 65.2% vs 65.9%, R -0.091 vs -0.081, perm P 0.6525, 2023-24 False, 2025-26 True -> NOT SHOWN
+
+GC: DEV n 387, TEST n 432 | base win/R  0.5R 67% -0.018 / 68% +0.005 | 1R 54% +0.019 / 53% +0.024 | 3R +0.044 / +0.113  (DEV / TEST)
+   1R   D1: DEV keep  63% win 51.4% R -0.028 | TEST keep  63% win 49.8% R -0.039
+   1R   D2: DEV keep  64% win 54.7% R +0.019 | TEST keep  71% win 54.5% R +0.074
+   1R   D3: DEV keep  72% win 52.2% R -0.029 | TEST keep  69% win 51.5% R -0.009
+   1R   D4: DEV keep  76% win 54.9% R +0.035 | TEST keep  79% win 54.1% R +0.050
+   1R   D5: DEV keep  61% win 51.1% R -0.041 | TEST keep  66% win 52.8% R +0.023
+   1R   D6: DEV keep  53% win 52.7% R -0.008 | TEST keep  54% win 56.5% R +0.089
+   1R   D7: DEV keep  63% win 55.0% R +0.022 | TEST keep  69% win 54.7% R +0.061
+   1R   D8: DEV keep  63% win 52.3% R -0.008 | TEST keep  58% win 50.0% R -0.036
+   1R   D9: DEV keep  59% win 54.3% R +0.014 | TEST keep  60% win 54.8% R +0.054
+   GC 1R: no eligible DEV filter -> NOT SHOWN
+   0.5R D1: DEV keep  63% win 65.0% R -0.054 | TEST keep  63% win 64.8% R -0.031
+   0.5R D2: DEV keep  64% win 68.8% R +0.009 | TEST keep  71% win 68.8% R +0.025
+   0.5R D3: DEV keep  72% win 65.1% R -0.053 | TEST keep  69% win 69.6% R +0.028
+   0.5R D4: DEV keep  76% win 68.1% R +0.000 | TEST keep  79% win 69.7% R +0.033
+   0.5R D5: DEV keep  61% win 64.1% R -0.066 | TEST keep  66% win 66.4% R -0.012
+   0.5R D6: DEV keep  53% win 66.8% R -0.021 | TEST keep  54% win 71.6% R +0.060
+   0.5R D7: DEV keep  63% win 69.0% R +0.000 | TEST keep  69% win 69.0% R +0.023
+   0.5R D8: DEV keep  63% win 64.2% R -0.060 | TEST keep  58% win 65.1% R -0.038
+   0.5R D9: DEV keep  59% win 69.6% R +0.016 | TEST keep  60% win 70.9% R +0.041
+   GC 0.5R DEV pick D9: TEST kept 261/432, win 70.9% vs 68.3%, R +0.041 vs +0.005, perm P 0.0757, 2023-24 True, 2025-26 False -> NOT SHOWN
+
+SI: DEV n 387, TEST n 417 | base win/R  0.5R 66% -0.048 / 66% +0.001 | 1R 49% -0.066 / 49% -0.029 | 3R -0.010 / +0.046  (DEV / TEST)
+   1R   D1: DEV keep  57% win 48.6% R -0.087 | TEST keep  57% win 46.9% R -0.067
+   1R   D2: DEV keep  67% win 48.8% R -0.076 | TEST keep  69% win 49.7% R +0.002
+   1R   D3: DEV keep  70% win 46.7% R -0.110 | TEST keep  68% win 49.1% R -0.016
+   1R   D4: DEV keep  80% win 47.7% R -0.098 | TEST keep  81% win 49.6% R -0.002
+   1R   D5: DEV keep  56% win 51.2% R -0.020 | TEST keep  60% win 50.2% R +0.001
+   1R   D6: DEV keep  58% win 49.6% R -0.045 | TEST keep  61% win 46.5% R -0.048
+   1R   D7: DEV keep  59% win 50.7% R -0.041 | TEST keep  69% win 49.1% R -0.023
+   1R   D8: DEV keep  52% win 52.5% R -0.011 | TEST keep  57% win 49.2% R -0.024
+   1R   D9: DEV keep  63% win 47.1% R -0.101 | TEST keep  64% win 47.7% R -0.019
+   SI 1R DEV pick D8: TEST kept 236/417, win 49.2% vs 48.7%, R -0.024 vs -0.029, perm P 0.4380, 2023-24 False, 2025-26 True -> NOT SHOWN
+   0.5R D1: DEV keep  57% win 65.9% R -0.048 | TEST keep  57% win 67.4% R +0.012
+   0.5R D2: DEV keep  67% win 66.5% R -0.035 | TEST keep  69% win 66.1% R +0.010
+   0.5R D3: DEV keep  70% win 61.9% R -0.107 | TEST keep  68% win 65.4% R -0.013
+   0.5R D4: DEV keep  80% win 63.9% R -0.076 | TEST keep  81% win 66.4% R +0.013
+   0.5R D5: DEV keep  56% win 65.9% R -0.041 | TEST keep  60% win 68.1% R +0.023
+   0.5R D6: DEV keep  58% win 66.8% R -0.019 | TEST keep  61% win 64.2% R -0.021
+   0.5R D7: DEV keep  59% win 66.1% R -0.040 | TEST keep  69% win 65.7% R -0.001
+   0.5R D8: DEV keep  52% win 67.5% R -0.034 | TEST keep  57% win 68.6% R +0.035
+   0.5R D9: DEV keep  63% win 64.8% R -0.051 | TEST keep  64% win 63.5% R -0.026
+   SI 0.5R: no eligible DEV filter -> NOT SHOWN

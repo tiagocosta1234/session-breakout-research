@@ -1,0 +1,18 @@
+H1 DOW NY: n 635 (131/yr), wins 32.9%, mean R -0.076 (gross -0.029), boot P 0.8986, years+ 2/6 -> NOT SHOWN
+    2021:+0.14 2022:-0.06 2023:+0.09 2024:-0.10 2025:-0.02 2026:-0.41
+    corr w/ NQ NY daily R +0.10; same-day overlap 357 days
+H2 NQ LDN: n 801 (115/yr), wins 25.3%, mean R -0.067 (gross -0.024), boot P 0.8742, years+ 3/8 -> NOT SHOWN
+    2019:+0.30 2020:-0.14 2021:-0.02 2022:-0.09 2023:+0.05 2024:-0.23 2025:-0.11 2026:+0.02
+    corr w/ NQ NY daily R +0.05; same-day overlap 398 days
+H3 ES LDN: n 787 (113/yr), wins 27.3%, mean R -0.107 (gross +0.027), boot P 0.9592, years+ 2/8 -> NOT SHOWN
+    2019:+0.03 2020:-0.11 2021:-0.13 2022:+0.19 2023:-0.08 2024:-0.27 2025:-0.16 2026:-0.27
+    corr w/ NQ NY daily R +0.08; same-day overlap 386 days
+H4 GC LDN: n 750 (103/yr), wins 28.8%, mean R -0.061 (gross +0.022), boot P 0.8420, years+ 1/8 -> NOT SHOWN
+    2019:-0.36 2020:-0.03 2021:-0.04 2022:+0.01 2023:-0.01 2024:-0.05 2025:-0.07 2026:-0.09
+    corr w/ NQ NY daily R -0.03; same-day overlap 362 days
+H5 SI LDN: n 837 (115/yr), wins 27.1%, mean R -0.072 (gross +0.012), boot P 0.8940, years+ 2/8 -> NOT SHOWN
+    2019:-0.55 2020:-0.30 2021:-0.14 2022:+0.45 2023:-0.29 2024:-0.01 2025:-0.03 2026:+0.08
+    corr w/ NQ NY daily R +0.01; same-day overlap 410 days
+desc DOW LDN: n 585 (120/yr), wins 26.5%, mean R -0.096 (gross +0.012), boot P 0.9160, years+ 2/6 -> NOT SHOWN
+    2021:+0.69 2022:+0.04 2023:-0.16 2024:-0.07 2025:-0.14 2026:-0.24
+    corr w/ NQ NY daily R +0.05; same-day overlap 282 days

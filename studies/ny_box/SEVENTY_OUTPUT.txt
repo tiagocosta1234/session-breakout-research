@@ -1,0 +1,8 @@
+trades 838; 2R win rate DEV 37.8% TEST 42.1%; cells searched 432; DEV survivors (n>=25, win>=70%) 0
+RESULT: 0 of 0 DEV 70% cells hold 70% on TEST
+descriptive: best 5 DEV cells (n>=25) and their TEST win rate
+  F6=2 & F7=0: DEV n 30 win 67% | TEST n 27 win 48%
+  F1=0 & F7=0: DEV n 33 win 64% | TEST n 27 win 37%
+  F1=0 & F9=1: DEV n 35 win 60% | TEST n 33 win 36%
+  F7=0 & F10=1: DEV n 27 win 59% | TEST n 24 win 42%
+  F7=0 & F8=1: DEV n 44 win 57% | TEST n 61 win 39%

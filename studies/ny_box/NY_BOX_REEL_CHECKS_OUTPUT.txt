@@ -1,0 +1,4 @@
+side -1: n 378, mean R +0.057
+side +1: n 506, mean R +0.238
+filter-rejected (counter-trend) trades: n 839, mean R +0.077
+unfiltered longs +0.146 (n 859), shorts +0.094 (n 864)
