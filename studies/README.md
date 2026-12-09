@@ -27,4 +27,11 @@ DEV = 2019-10 to 2022-12, TEST = 2023-01 to 2026-09, costs NQ 1.0 / ES 0.75 / GC
 | 1R / 0.5R + direction | The rule at 1R and 0.5R targets with 9 direction filters (incl. a strong breaking candle), NQ / ES / GC / SI | 0 of 8 shown. 0.5R wins about 70% and nets about 0 R; best was gold 0.5R with the strong candle (P 0.08) | `PREREG_ONE_R_DIRECTION.md`, `one_r_direction.py`, `ONE_R_DIRECTION_OUTPUT.txt` |
 | Perps | The rule on Binance BTC / ETH perps, three sessions | 0 of 6 shown: +0.11-0.12 R gross, but costs take 0.18-0.34 R | `perps/PREREG_PERPS_BOX.md`, `perps_box.py`, `PERPS_BOX_OUTPUT.txt` |
 
+## Earlier first pass: session breakouts on CFD data
+
+`session_breakout_cfd/` is the study this repo grew out of, merged in with its history (it was a separate repo).
+Opening-range breakouts on Nasdaq 100, S&P 500, DAX and gold, broker CFD bid/ask 1-minute bars 2013-2026, costs from
+the recorded spread, Asia / London / New York opens: **0 of 216 variants pass**. Self-contained: its own plan
+(`docs/PLAN.md`), engine (`src/sbs/`), tests and report; its 7 tests also run with the root `pytest`.
+
 Top-3 equity curves and R stats for each study: `results/top3/TOP3.md` (built by `scripts/top3_cards.py`).

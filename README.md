@@ -21,6 +21,11 @@ breakout on these markets survives a DEV screen.
 optimiser, new markets, narrow box, limit entry, management, second edge, win-day features, 70% cells, streaks
 (skip-after-a-win SHOWN), Tokyo, session grid, 1R / 0.5R with direction filters, crypto perps. Index: **[studies/README.md](studies/README.md)**.
 
+**Earlier first pass on CFD data** (`studies/session_breakout_cfd/`, formerly its own repo): one opening-range breakout
+family on Nasdaq 100, S&P 500, DAX and gold CFD bid/ask bars, 2013-2026, Asia / London / New York opens:
+**216 variants, 0 pass.** Index breakouts at the NY and Frankfurt opens leaned slightly positive; gold lost in every
+session. Same answer as the futures study, on a different data source and a longer history.
+
 **Top 3 of every study** (equity curves + R stats, hindsight ranking): **[results/top3/TOP3.md](results/top3/TOP3.md)**.
 
 ![heatmap](results/figures/heatmap_family.png)

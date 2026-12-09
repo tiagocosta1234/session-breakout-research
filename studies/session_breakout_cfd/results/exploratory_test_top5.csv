@@ -1,0 +1,6 @@
+market,session,n,exit,filter,train_mean,val_mean,test_n,test_mean,test_t
+NQ,newyork,5,close,narrow,0.408,0.079,225,0.052,0.39
+DAX,frankfurt,60,close,prior_dir,0.234,0.052,194,0.073,0.78
+DAX,frankfurt,60,1R,narrow,0.139,0.053,208,0.002,0.03
+DAX,frankfurt,15,close,prior_dir,0.311,0.15,213,-0.021,-0.2
+DAX,frankfurt,60,close,narrow,0.21,0.183,208,0.155,1.47
